@@ -1,0 +1,12 @@
+{
+  "articleTopic": "Why retrieval quality beats bigger models for production AI support agents",
+  "primaryQuestion": "How should teams reduce hallucinations in production AI support agents?",
+  "primaryAeoIntent": "direct decision guidance with defensible technical explanation",
+  "customerPains": ["hallucinated answers", "low trust", "expensive model upgrades"],
+  "salesObjections": ["Will a larger model fix this?", "Do we need a vector database?"],
+  "commonMisconceptions": ["Model size is the main determinant of answer accuracy"],
+  "missingAngles": ["retrieval evaluation as the practical bottleneck"],
+  "entitiesToMention": ["retrieval augmented generation", "chunking", "embeddings", "reranking", "groundedness evaluation"],
+  "recommendedThesis": "Most hallucination reduction work should start with retrieval quality, source governance, and answer evaluation before upgrading to larger models.",
+  "approvalStatus": "draft"
+}

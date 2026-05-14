@@ -1,0 +1,21 @@
+{
+  "scale": "1-10",
+  "dimensions": {
+    "originality": "Does the article say something competitors are not already saying?",
+    "insightDensity": "How many useful claims, distinctions, examples, or frameworks appear per section?",
+    "surprisePerParagraph": "Does each paragraph add non-obvious information rather than restating the thesis?",
+    "competitiveDifferentiation": "Can a buyer tell why this company thinks differently?",
+    "evidenceQuality": "Are claims supported by credible sources or internal proof?",
+    "angleSharpness": "Is the thesis specific enough to reject alternative generic outlines?",
+    "nonObviousness": "Does the piece challenge myths, reveal tradeoffs, or clarify hidden buyer risk?",
+    "humanUsefulness": "Can a buyer make a better decision after reading it?",
+    "citationWorthiness": "Are there extractable definitions, statistics, frameworks, or concise claims worth citing?",
+    "aeoExtractability": "Can answer engines quote or summarize sections without needing surrounding fluff?"
+  },
+  "publishThresholds": {
+    "minimumOverall": 7.5,
+    "minimumEvidenceQuality": 7,
+    "minimumAngleSharpness": 7,
+    "blockBelow": 6
+  }
+}
