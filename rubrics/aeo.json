@@ -1,0 +1,22 @@
+{
+  "scale": "1-10",
+  "checks": [
+    "directAnswerQuality",
+    "extractableDefinitions",
+    "faqQuality",
+    "entityCoverage",
+    "comparisonTables",
+    "decisionFrameworks",
+    "schemaOpportunities",
+    "sourceCredibility",
+    "quoteWorthiness",
+    "headingClarity",
+    "paragraphDensity",
+    "citationLikelihood",
+    "snippetPotential"
+  ],
+  "publishThresholds": {
+    "minimumAeoScore": 8,
+    "required": ["direct answer block", "FAQ", "source-backed claims", "clear headings"]
+  }
+}
